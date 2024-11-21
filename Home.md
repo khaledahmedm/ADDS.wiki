@@ -1,8 +1,8 @@
 Welcome to the ADDS wiki!
 
-Current version : 3.1
+Current version : 3.1 (Beta Version) - For a stable version please use V 3.00
 
-Key Changes:
+Key Changes in V 3.1 :
 
 
 Timestamp Format: The timestamp format is now more precise with hours, minutes, and seconds (yyyy-MM-dd_HH-mm-ss), ensuring unique filenames even within the same day.
